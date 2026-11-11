@@ -70,6 +70,13 @@ A curated list of operating systems, software, and privacy services.
 
 ## Software
 
+### Discord Clients
+| Software | Link | Notes |
+|----------|------|-------|
+| **Vesktop** | https://vesktop.dev/ | Lightweight, vencord wrapper. |
+| **yapfast** | https://yapfast.com/ | Lightweight, minimal, rust |
+
+
 ### Torrenting
 
 | Software | Link | Notes |
